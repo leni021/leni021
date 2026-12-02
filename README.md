@@ -18,8 +18,6 @@
 
 Desarrollador autodidacta especializado en **aplicaciones de escritorio multiplataforma** con Electron.js y **backend** con Node.js. Construyo herramientas reales para negocios locales cubriendo todo el ciclo: relevamiento, arquitectura, implementacion, CI/CD y soporte.
 
-Formacion en proyectos open source y documentacion oficial. En proceso de inscripcion en **Desarrollo de Software - UADE** (agosto 2026).
-
 ---
 
 <br>
