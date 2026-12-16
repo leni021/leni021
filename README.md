@@ -3,7 +3,7 @@
 **Desarrollo asistido por IA · Automatización · Ciberseguridad y Redes**  
 Buenos Aires, Argentina
 
-Construyo proyectos reales guiando herramientas de inteligencia artificial como Claude Code y Codex. Yo defino qué hay que resolver, reviso lo que la IA genera, lo pruebo y lo publico. En 2026 terminé la capacitación en Ciberseguridad y Redes de la UTN y la Fundación Empujar, y estoy estudiando Python.
+Construyo proyectos reales guiando herramientas de inteligencia artificial como Claude Code y Codex. Yo defino qué hay que resolver, reviso lo que la IA genera, lo pruebo y lo publico. En 2026 terminé la capacitación en Ciberseguridad y Redes de la UTN y la Fundación Empujar.
 
 ## Proyectos
 
@@ -34,7 +34,6 @@ Claude Code · Codex · ChatGPT · Gemini · GitHub Copilot · Git y GitHub
 - Capacitación en Ciberseguridad y Redes — UTN y Fundación Empujar (2026)
 - Claude 101 y Claude Code 101 — Anthropic (2026)
 - Introducción a la IA generativa, Uso responsable de la IA generativa y Dominando el prompting — Accenture (2026)
-- Python — certificación en curso
 
 ## Contacto
 
