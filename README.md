@@ -23,7 +23,7 @@ Construyo proyectos reales guiando herramientas de **inteligencia artificial** c
 ## Tecnologías de mis proyectos
 
 <p>
-<img src="https://img.shields.io/badge/Electron-161b22?style=flat-square&logo=electron&logoColor=47848F" alt="Electron" /> <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=node.js&logoColor=339933" alt="Node" /> <img src="https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" /> <img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" /> <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JS" /> <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML" /> <img src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=1572B6" alt="CSS" /> <img src="https://img.shields.io/badge/EJS-161b22?style=flat-square&logo=ejs&logoColor=B4CA65" alt="EJS" /> <img src="https://img.shields.io/badge/%F0%9F%8E%AD%20Playwright-161b22?style=flat-square" alt="Playwright" /> <img src="https://img.shields.io/badge/WhatsApp_Cloud_API-161b22?style=flat-square&logo=whatsapp&logoColor=25D366" alt="WhatsApp" /> <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
+<img src="https://img.shields.io/badge/n8n-161b22?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n" /> <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" /> <img src="https://img.shields.io/badge/Electron-161b22?style=flat-square&logo=electron&logoColor=47848F" alt="Electron" /> <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=node.js&logoColor=339933" alt="Node" /> <img src="https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" /> <img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" /> <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JS" /> <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML" /> <img src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=1572B6" alt="CSS" /> <img src="https://img.shields.io/badge/EJS-161b22?style=flat-square&logo=ejs&logoColor=B4CA65" alt="EJS" /> <img src="https://img.shields.io/badge/%F0%9F%8E%AD%20Playwright-161b22?style=flat-square" alt="Playwright" /> <img src="https://img.shields.io/badge/WhatsApp_Cloud_API-161b22?style=flat-square&logo=whatsapp&logoColor=25D366" alt="WhatsApp" /> <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
 </p>
 
 ## Herramientas de IA que uso
@@ -37,6 +37,16 @@ Construyo proyectos reales guiando herramientas de **inteligencia artificial** c
 ---
 
 ## Proyectos
+
+<br>
+
+**Sistema de turnos con n8n — Automatización de reservas**
+<br>
+<sub>`n8n` `Webhook` `Google Sheets` `Gmail` `Docker` `JavaScript`</sub>
+
+Dos workflows de n8n para un negocio que atiende con turnos: recibe reservas por webhook, valida los datos, evita horarios duplicados, guarda todo en Google Sheets, confirma por mail y manda un recordatorio el día anterior. Probado de punta a punta con Google Sheets y Gmail (OAuth2).
+
+<a href="https://github.com/leni021/n8n-sistema-turnos"><img src="https://img.shields.io/badge/Ver_repositorio-161b22?style=flat-square&logo=github&logoColor=b0b0b0" alt="Repositorio n8n sistema de turnos" /></a>
 
 <br>
 
