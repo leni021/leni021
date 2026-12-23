@@ -16,7 +16,7 @@
 
 ---
 
-Construyo proyectos reales guiando herramientas de **inteligencia artificial** como Claude Code y Codex. Yo defino qué hay que resolver, reviso lo que la IA genera, lo pruebo y lo publico. En 2026 terminé la capacitación en **Ciberseguridad y Redes** de la UTN y la Fundación Empujar.
+Construyo proyectos reales guiando herramientas de **inteligencia artificial**. Yo defino qué hay que resolver, reviso lo que la IA genera, lo pruebo y lo publico. En 2026 terminé la capacitación en **Ciberseguridad y Redes** de la UTN y la Fundación Empujar.
 
 <br>
 
