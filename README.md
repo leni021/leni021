@@ -1,127 +1,131 @@
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=3000&color=B0B0B0&center=true&vCenter=true&width=700&lines=Lenning+Hidalgo)](https://git.io/typing-svg)
-
-<sub>`Desarrollo asistido por IA  ·  Automatización  ·  Ciberseguridad y Redes`</sub>
-
-<br>
-
-<img src="https://img.shields.io/badge/-Disponible_para_trabajar-000000?style=flat-square&labelColor=0d1117&color=000000&logoColor=b0b0b0" alt="Disponible" />
-&nbsp;
-<img src="https://img.shields.io/badge/-Buenos_Aires,_Argentina-161b22?style=flat-square&labelColor=161b22&color=161b22&logoColor=b0b0b0" alt="Ubicacion" />
-
-</div>
-
-<br>
-
----
-
-Construyo proyectos reales guiando herramientas de **inteligencia artificial**. Yo defino qué hay que resolver, reviso lo que la IA genera, lo pruebo y lo publico. En 2026 terminé la capacitación en **Ciberseguridad y Redes** de la UTN y la Fundación Empujar.
-
-<br>
-
-## Tecnologías de mis proyectos
-
-<p>
-<img src="https://img.shields.io/badge/n8n-161b22?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n" /> <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" /> <img src="https://img.shields.io/badge/Electron-161b22?style=flat-square&logo=electron&logoColor=47848F" alt="Electron" /> <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=node.js&logoColor=339933" alt="Node" /> <img src="https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" /> <img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" /> <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JS" /> <img src="https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML" /> <img src="https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=1572B6" alt="CSS" /> <img src="https://img.shields.io/badge/EJS-161b22?style=flat-square&logo=ejs&logoColor=B4CA65" alt="EJS" /> <img src="https://img.shields.io/badge/%F0%9F%8E%AD%20Playwright-161b22?style=flat-square" alt="Playwright" /> <img src="https://img.shields.io/badge/WhatsApp_Cloud_API-161b22?style=flat-square&logo=whatsapp&logoColor=25D366" alt="WhatsApp" /> <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
+<p align="right">
+  <a href="README.md"><img src="assets/btn-es-on.svg" width="72" height="32" alt="Español"></a>
+  <a href="README.en.md"><img src="assets/btn-en.svg" width="72" height="32" alt="Read in English"></a>
 </p>
 
-## Herramientas de IA que uso
-
-<p>
-<img src="https://img.shields.io/badge/Claude_Code-161b22?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code" /> <img src="https://img.shields.io/badge/%E2%9A%A1%20Codex-161b22?style=flat-square" alt="Codex" /> <img src="https://img.shields.io/badge/%F0%9F%A4%96%20ChatGPT-161b22?style=flat-square" alt="ChatGPT" /> <img src="https://img.shields.io/badge/Gemini-161b22?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini" /> <img src="https://img.shields.io/badge/GitHub_Copilot-161b22?style=flat-square&logo=githubcopilot&logoColor=FFFFFF" alt="GitHub Copilot" />
+<p align="center">
+  <img src="assets/banner-es.svg" width="960" alt="Lenning Hidalgo Ramos. Buenos Aires. Desarrollo, automatización y redes.">
 </p>
 
-<br>
+# Lenning Hidalgo Ramos
 
----
+**leni** · Buenos Aires, Argentina
+
+Desarrollador de apps web y de escritorio, y de automatizaciones. Tengo formación en **Ciberseguridad y Redes** (UTN y Fundación Empujar, 2026). Trabajo de repartidor en moto mientras programo y armo soluciones para negocios de barrio.
+
+Sitio: [hidalgosoluciones.dev](https://hidalgosoluciones.dev)
+
+<p>
+  <a href="#proyectos">Proyectos</a> ·
+  <a href="#tecnologías">Tecnologías</a> ·
+  <a href="#en-curso">En curso</a> ·
+  <a href="#para-reclutadores">Para reclutadores</a> ·
+  <a href="#contacto">Contacto</a>
+</p>
+
+<p align="center"><img src="assets/rule.svg" width="960" alt=""></p>
 
 ## Proyectos
 
-<br>
+### BarberOS
+App de escritorio para Windows que gestiona una barbería: agenda de turnos, clientes, barberos, servicios, productos y cierre de caja. Funciona sin internet y se actualiza sola. Hay **15 versiones publicadas** en GitHub Releases.
 
-**Sistema de turnos con n8n — Automatización de reservas**
-<br>
-<sub>`n8n` `Webhook` `Google Sheets` `Gmail` `Docker` `JavaScript`</sub>
+`Electron` `JavaScript` `HTML` `CSS` `SQLite` `electron-updater`
 
-Dos workflows de n8n para un negocio que atiende con turnos: recibe reservas por webhook, valida los datos, evita horarios duplicados, guarda todo en Google Sheets, confirma por mail y manda un recordatorio el día anterior. Probado de punta a punta con Google Sheets y Gmail (OAuth2).
+[Repositorio](https://github.com/leni021/BarberOS)
 
-<a href="https://github.com/leni021/n8n-sistema-turnos"><img src="https://img.shields.io/badge/Ver_repositorio-161b22?style=flat-square&logo=github&logoColor=b0b0b0" alt="Repositorio n8n sistema de turnos" /></a>
+### Kiosco Luzuriaga
+Sitio de pedidos para un kiosco de barrio, con un cliente real. El cliente arma el pedido, adjunta el comprobante y el negocio recibe el detalle y el comprobante por WhatsApp.
 
-<br>
+`Node.js` `Express` `EJS` `SQLite` `WhatsApp Cloud API`
 
-**BarberOS — Gestión para barberías**
-<br>
-<sub>`Electron` `JavaScript` `HTML` `CSS` `SQLite`</sub>
+[Repositorio](https://github.com/leni021/kiosco-luzuriaga)
 
-App de escritorio para gestionar una barbería: agenda de turnos, clientes, barberos, servicios, productos y cierre de caja. Tiene **15 versiones publicadas** y se actualiza sola cuando sale una nueva.
+### Sistema de turnos con n8n
+Dos workflows para un negocio que atiende con turnos: la reserva entra por webhook, se validan los datos, no se pisan horarios, queda en Google Sheets, se confirma por mail y al día siguiente sale un recordatorio. Corre en Docker.
 
-<a href="https://github.com/leni021/BarberOS"><img src="https://img.shields.io/badge/Ver_repositorio-161b22?style=flat-square&logo=github&logoColor=b0b0b0" alt="Repositorio BarberOS" /></a>
+`n8n` `JavaScript` `Google Sheets` `Gmail` `Docker`
 
-<br>
+[Repositorio](https://github.com/leni021/n8n-sistema-turnos)
 
-**Kiosco Luzuriaga — Pedidos por WhatsApp (cliente real)**
-<br>
-<sub>`Node.js` `Express` `EJS` `SQLite` `WhatsApp Cloud API`</sub>
+### encendeme
+Página de Año Nuevo en 3D: armás tu terraza, tus amigos te dejan cohetes con un mensaje y a las 00:00 explotan. Está publicada.
 
-Sitio de pedidos para un kiosco de barrio. El cliente arma su pedido en la web, adjunta el comprobante de pago y el negocio lo recibe por WhatsApp.
+`JavaScript` `Three.js` `Supabase` `Cloudflare Pages`
 
-<a href="https://github.com/leni021/kiosco-luzuriaga"><img src="https://img.shields.io/badge/Ver_repositorio-161b22?style=flat-square&logo=github&logoColor=b0b0b0" alt="Repositorio Kiosco Luzuriaga" /></a>
+[Demo](https://encendeme.pages.dev) · [Repositorio](https://github.com/leni021/encendeme)
 
-<br>
+<p align="center">
+  <img src="assets/projects/encendeme-portada.jpg" width="720" alt="Portada de encendeme: una terraza de Año Nuevo con el texto Dejame un cohete.">
+</p>
 
-**Vision Automation Agent — Automatización con IA**
-<br>
-<sub>`Node.js` `Playwright` `GPT-4o (GitHub Models)` `SQLite`</sub>
+### Dividir la cuenta
+Microapp para dividir la cuenta de una cena, con propina y quién le paga a quién. Los datos quedan en el dispositivo.
 
-Experimento de automatización de navegador: el agente toma capturas de pantalla, le pide a GPT-4o que interprete la página y decide el siguiente paso. Lo usé para practicar con portales de empleo.
+`HTML` `CSS` `JavaScript`
 
-<a href="https://github.com/leni021/vision-automation-agent"><img src="https://img.shields.io/badge/Ver_repositorio-161b22?style=flat-square&logo=github&logoColor=b0b0b0" alt="Repositorio Vision Automation Agent" /></a>
+[Demo](https://leni021.github.io/dividir-la-cuenta/) · [Repositorio](https://github.com/leni021/dividir-la-cuenta)
 
-<br>
+<p align="center">
+  <img src="assets/projects/dividir-la-cuenta.png" width="640" alt="Pantalla de Dividir la cuenta, con total, propina y personas.">
+</p>
 
----
+### Vision Automation Agent
+Experimento de aprendizaje: Playwright abre el navegador, GPT-4o interpreta capturas de pantalla y el agente decide el siguiente paso. El avance queda en SQLite.
 
-## Formación
+`Node.js` `Playwright` `SQLite`
 
-- Capacitación en Ciberseguridad y Redes — UTN y Fundación Empujar (2026)
-- Claude 101 y Claude Code 101 — Anthropic (2026)
-- Introducción a la IA generativa, Uso responsable de la IA generativa y Dominando el prompting — Accenture (2026)
+[Repositorio](https://github.com/leni021/vision-automation-agent)
 
-<br>
+### mi-sitio.web
+Trabajo de maquetado de 2025, hecho con HTML y CSS: la página de una agencia creativa ficticia, en grupo.
 
----
+`HTML` `CSS`
 
-## Estadísticas
+[Sitio](https://leni021.github.io/mi-sitio.web/) · [Repositorio](https://github.com/leni021/mi-sitio.web)
 
-<div align="center">
+<p align="center"><img src="assets/rule.svg" width="960" alt=""></p>
 
-<img src="https://streak-stats.demolab.com?user=leni021&theme=github-dark-blue&hide_border=true&background=0d1117&ring=b0b0b0&fire=b0b0b0&currStreakLabel=b0b0b0&sideLabels=8b949e&dates=8b949e&sideNums=b0b0b0" alt="GitHub Streak" />
+## Tecnologías
 
-</div>
+**Desarrollo.** JavaScript, Node.js, Express, EJS, Electron, SQLite, HTML y CSS. En los repos también aparecen Playwright, Three.js, Supabase, Multer y Helmet.
 
-<br>
+**Automatización.** n8n, Docker, Google Sheets y Gmail para pedidos, turnos y avisos.
 
----
+**Sistemas y redes.** Linux, Kali Linux, Nmap, Wazuh, redes TCP/IP y reparación de PC.
 
-<br>
+**Cómo construyo.** Defino el problema, pruebo lo que sale y lo publico. Uso desarrollo asistido por IA, entre otras herramientas con Claude Code.
+
+<p align="center"><img src="assets/rule.svg" width="960" alt=""></p>
+
+## En curso
+
+Laboratorios que estoy por armar. Todavía están **en construcción**:
+
+- Mesa de ayuda con GLPI
+- Active Directory con Windows Server
+- Monitoreo con Wazuh
+
+En [hidalgosoluciones.dev](https://hidalgosoluciones.dev) también figura Flotita, una app en desarrollo para dueños que alquilan autos y motos.
+
+<p align="center"><img src="assets/rule.svg" width="960" alt=""></p>
+
+## Para reclutadores
+
+Busco mi primer trabajo formal en **soporte técnico**, **mesa de ayuda**, **NOC/SOC jr** o **desarrollo jr**, en CABA, híbrido o remoto.
+
+- Disponibilidad inmediata
+- Cualquier turno
+- Inglés técnico de lectura
+
+<p align="center"><img src="assets/rule.svg" width="960" alt=""></p>
 
 ## Contacto
 
-<div align="center">
+- Mail: [favian0218@gmail.com](mailto:favian0218@gmail.com)
+- Sitio: [hidalgosoluciones.dev](https://hidalgosoluciones.dev)
+- LinkedIn: [lenning-hidalgo-ramos](https://www.linkedin.com/in/lenning-hidalgo-ramos-916665216)
 
-<a href="mailto:favian0218@gmail.com"><img src="https://img.shields.io/badge/favian0218@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-&nbsp;
-<a href="https://github.com/leni021"><img src="https://img.shields.io/badge/github.com/leni021-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-&nbsp;
-<a href="https://linkedin.com/in/lenning-hidalgo-ramos-916665216"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=leni021&color=0d1117&style=flat-square&label=Visitas+al+perfil" alt="Visitas" />
-
-</div>
+<p align="center">
+  <img src="assets/footer-es.svg" width="960" alt="leni en Buenos Aires, listo para el primer turno">
+</p>
