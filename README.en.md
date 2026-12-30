@@ -4,14 +4,14 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner-en.svg" width="960" alt="Lenning Hidalgo Ramos. Buenos Aires. Development, automation, and networks.">
+  <img src="assets/banner-en.png" width="960" alt="Lenning Hidalgo Ramos. Buenos Aires. Blue Team, networks, and automation.">
 </p>
 
 # Lenning Hidalgo Ramos
 
 **leni** · Buenos Aires, Argentina
 
-I build web apps, desktop apps, and automations. I trained in **Cybersecurity and Networks** (UTN and Fundación Empujar, 2026). I work as a motorcycle courier while I write software and build tools for neighborhood businesses.
+I build web apps, desktop apps, and automations. I trained in **Cybersecurity and Networks** (UTN and Fundación Empujar, 2026). My focus is **Blue Team**: defense, monitoring with Wazuh, and networks. I work as a motorcycle courier while I write software and build tools for neighborhood businesses.
 
 Site: [hidalgosoluciones.dev](https://hidalgosoluciones.dev)
 
