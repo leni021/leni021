@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="72" height="32" viewBox="0 0 72 32" role="img" aria-label="English">
-  <rect x="1" y="1" width="70" height="30" rx="3" fill="#12141a" stroke="#9e1b2e"/>
-  <text x="36" y="21" text-anchor="middle" fill="#f4efe6" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" font-weight="700">EN</text>
+  <rect width="72" height="32" fill="#07090c"/>
+  <rect x="1.5" y="1.5" width="69" height="29" fill="none" stroke="#4fb3d9" stroke-width="2"/>
+  <text x="36" y="21" text-anchor="middle" fill="#e7f4f8" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700">EN</text>
 </svg>

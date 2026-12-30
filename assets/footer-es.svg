@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="960" height="64" role="img" aria-label="Leni — Buenos Aires">
-  <rect width="960" height="64" fill="#070709"/>
-  <rect x="0" y="0" width="960" height="2" fill="#9e1b2e"/>
-  <text x="480" y="38" text-anchor="middle" fill="#c8c2b6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13">leni@buenos-aires:~$ listo para el primer turno</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 56" width="960" height="56" role="img" aria-label="Leni, Buenos Aires">
+  <rect width="960" height="56" fill="#07090c"/>
+  <rect x="0" y="0" width="960" height="3" fill="#4fb3d9"/>
+  <text x="480" y="34" text-anchor="middle" fill="#8eb4c4" font-family="Liberation Mono, Consolas, monospace" font-size="13">leni@buenos-aires:~$ blue team</text>
 </svg>
