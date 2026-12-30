@@ -4,14 +4,14 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner-es.svg" width="960" alt="Lenning Hidalgo Ramos. Buenos Aires. Desarrollo, automatización y redes.">
+  <img src="assets/banner-es.svg" width="960" alt="Lenning Hidalgo Ramos. Buenos Aires. Blue Team, redes y automatización.">
 </p>
 
 # Lenning Hidalgo Ramos
 
 **leni** · Buenos Aires, Argentina
 
-Desarrollador de apps web y de escritorio, y de automatizaciones. Tengo formación en **Ciberseguridad y Redes** (UTN y Fundación Empujar, 2026). Trabajo de repartidor en moto mientras programo y armo soluciones para negocios de barrio.
+Desarrollador de apps web y de escritorio, y de automatizaciones. Tengo formación en **Ciberseguridad y Redes** (UTN y Fundación Empujar, 2026). Me oriento a **Blue Team**: defensa, monitoreo con Wazuh y redes. Trabajo de repartidor en moto mientras programo y armo soluciones para negocios de barrio.
 
 Sitio: [hidalgosoluciones.dev](https://hidalgosoluciones.dev)
 
@@ -127,5 +127,5 @@ Busco mi primer trabajo formal en **soporte técnico**, **mesa de ayuda**, **NOC
 - LinkedIn: [lenning-hidalgo-ramos](https://www.linkedin.com/in/lenning-hidalgo-ramos-916665216)
 
 <p align="center">
-  <img src="assets/footer-es.svg" width="960" alt="leni en Buenos Aires, listo para el primer turno">
+  <img src="assets/footer-es.svg" width="960" alt="leni en Buenos Aires, Blue Team">
 </p>
