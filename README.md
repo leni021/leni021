@@ -1,131 +1,104 @@
 <p align="right">
-  <a href="README.md"><img src="assets/btn-es-on.svg" width="72" height="32" alt="Español"></a>
-  <a href="README.en.md"><img src="assets/btn-en.svg" width="72" height="32" alt="Read in English"></a>
+  <a href="README.md"><img src="assets/boton-es-on.svg" width="54" height="40" alt="Español"></a> <a href="README.en.md"><img src="assets/boton-en.svg" width="58" height="40" alt="Read in English"></a>
 </p>
 
 <p align="center">
-  <img src="assets/banner-es.png" width="960" alt="Lenning Hidalgo Ramos. Buenos Aires. Blue Team, redes y automatización.">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/portada-es-movil.svg">
+    <img src="assets/portada-es.svg" width="960" alt="La ciudad duerme, yo no. Una ciudad de noche en movimiento bajo la lluvia: cae un rayo, se corta la luz y una señal celeste la vuelve a prender.">
+  </picture>
 </p>
 
 # Lenning Hidalgo Ramos
 
-**leni** · Buenos Aires, Argentina
+Desarrollo apps web y de escritorio, y automatizaciones. Me formé en **Ciberseguridad y Redes** (UTN y Fundación Empujar, 2026) y me oriento a **Blue Team**: defensa, monitoreo con Wazuh y redes.
 
-Desarrollador de apps web y de escritorio, y de automatizaciones. Tengo formación en **Ciberseguridad y Redes** (UTN y Fundación Empujar, 2026). Me oriento a **Blue Team**: defensa, monitoreo con Wazuh y redes. Trabajo de repartidor en moto mientras programo y armo soluciones para negocios de barrio.
-
-Sitio: [hidalgosoluciones.dev](https://hidalgosoluciones.dev)
+Trabajo de repartidor en moto mientras programo y armo soluciones para negocios de barrio.
 
 <p>
-  <a href="#proyectos">Proyectos</a> ·
-  <a href="#tecnologías">Tecnologías</a> ·
-  <a href="#en-curso">En curso</a> ·
-  <a href="#para-reclutadores">Para reclutadores</a> ·
-  <a href="#contacto">Contacto</a>
+  <a href="#proyectos"><img src="assets/boton-ir-proyectos.svg" width="116" height="40" alt="Proyectos"></a> <a href="#tecnologías"><img src="assets/boton-ir-tecnologias.svg" width="132" height="40" alt="Tecnologías"></a> <a href="#en-curso"><img src="assets/boton-ir-en-curso.svg" width="104" height="40" alt="En curso"></a> <a href="#contacto"><img src="assets/boton-ir-contacto.svg" width="109" height="40" alt="Contacto"></a>
 </p>
 
-<p align="center"><img src="assets/rule.svg" width="960" alt=""></p>
+<p align="center"><img src="assets/senal.svg" width="960" alt=""></p>
 
 ## Proyectos
 
-### BarberOS
-App de escritorio para Windows que gestiona una barbería: agenda de turnos, clientes, barberos, servicios, productos y cierre de caja. Funciona sin internet y se actualiza sola. Hay **15 versiones publicadas** en GitHub Releases.
+<a href="https://github.com/leni021/BarberOS"><img src="assets/barberos-es.svg" width="960" alt="BarberOS: turnos, clientes y caja"></a>
 
-`Electron` `JavaScript` `HTML` `CSS` `SQLite` `electron-updater`
+App de escritorio para Windows que gestiona una barbería: agenda, clientes, barberos, servicios, productos y cierre de caja. Funciona sin internet, se actualiza sola y tiene **15 versiones publicadas**.
 
-[Repositorio](https://github.com/leni021/BarberOS)
+`Electron` `JavaScript` `SQLite` `electron-updater`
 
-### Kiosco Luzuriaga
-Sitio de pedidos para un kiosco de barrio, con un cliente real. El cliente arma el pedido, adjunta el comprobante y el negocio recibe el detalle y el comprobante por WhatsApp.
+<p><a href="https://github.com/leni021/BarberOS"><img src="assets/boton-ver-codigo.svg" width="122" height="40" alt="Ver código"></a> <a href="https://github.com/leni021/BarberOS/releases"><img src="assets/boton-versiones.svg" width="118" height="40" alt="Descargas"></a></p>
+
+<a href="https://github.com/leni021/kiosco-luzuriaga"><img src="assets/kiosco-es.svg" width="960" alt="Kiosco Luzuriaga: pedidos que llegan por WhatsApp"></a>
+
+Sitio de pedidos para un kiosco de barrio, con un cliente real. La persona arma el pedido, adjunta el comprobante y al negocio le llega todo por WhatsApp.
 
 `Node.js` `Express` `EJS` `SQLite` `WhatsApp Cloud API`
 
-[Repositorio](https://github.com/leni021/kiosco-luzuriaga)
+<p><a href="https://github.com/leni021/kiosco-luzuriaga"><img src="assets/boton-ver-codigo.svg" width="122" height="40" alt="Ver código"></a></p>
 
-### Sistema de turnos con n8n
-Dos workflows para un negocio que atiende con turnos: la reserva entra por webhook, se validan los datos, no se pisan horarios, queda en Google Sheets, se confirma por mail y al día siguiente sale un recordatorio. Corre en Docker.
+<a href="https://github.com/leni021/n8n-sistema-turnos"><img src="assets/turnos-es.svg" width="960" alt="Turnos con n8n: reserva, confirma y recuerda solo"></a>
+
+Dos workflows para un negocio que atiende con turnos. La reserva entra por webhook, se valida que no pise otro horario, queda en Google Sheets, se confirma por mail y el día anterior sale el recordatorio.
 
 `n8n` `JavaScript` `Google Sheets` `Gmail` `Docker`
 
-[Repositorio](https://github.com/leni021/n8n-sistema-turnos)
+<p><a href="https://github.com/leni021/n8n-sistema-turnos"><img src="assets/boton-ver-codigo.svg" width="122" height="40" alt="Ver código"></a></p>
 
-### encendeme
-Página de Año Nuevo en 3D: armás tu terraza, tus amigos te dejan cohetes con un mensaje y a las 00:00 explotan. Está publicada.
+<a href="https://encendeme.pages.dev"><img src="assets/encendeme-es.svg" width="960" alt="encendeme: Año Nuevo en 3D, con mensajes"></a>
+
+Página de Año Nuevo en 3D: armás tu terraza, tus amigos te dejan cohetes con un mensaje y a las 00:00 explotan.
 
 `JavaScript` `Three.js` `Supabase` `Cloudflare Pages`
 
-[Demo](https://encendeme.pages.dev) · [Repositorio](https://github.com/leni021/encendeme)
+<p><a href="https://encendeme.pages.dev"><img src="assets/boton-ver-demo.svg" width="126" height="40" alt="Abrir demo"></a> <a href="https://github.com/leni021/encendeme"><img src="assets/boton-ver-codigo.svg" width="122" height="40" alt="Ver código"></a></p>
 
-<p align="center">
-  <img src="assets/projects/encendeme-portada.jpg" width="720" alt="Portada de encendeme: una terraza de Año Nuevo con el texto Dejame un cohete.">
-</p>
+### Más proyectos
 
-### Dividir la cuenta
-Microapp para dividir la cuenta de una cena, con propina y quién le paga a quién. Los datos quedan en el dispositivo.
+- **Dividir la cuenta:** Divide la cuenta de una cena, con propina y quién le paga a quién. [Demo](https://leni021.github.io/dividir-la-cuenta/) · [Código](https://github.com/leni021/dividir-la-cuenta)
+- **Vision Automation Agent:** Experimento: Playwright abre el navegador y GPT-4o decide el próximo paso mirando capturas. [Código](https://github.com/leni021/vision-automation-agent)
+- **mi-sitio.web:** Maquetado de 2025 en HTML y CSS, hecho en grupo. [Sitio](https://leni021.github.io/mi-sitio.web/) · [Código](https://github.com/leni021/mi-sitio.web)
 
-`HTML` `CSS` `JavaScript`
-
-[Demo](https://leni021.github.io/dividir-la-cuenta/) · [Repositorio](https://github.com/leni021/dividir-la-cuenta)
-
-<p align="center">
-  <img src="assets/projects/dividir-la-cuenta.png" width="640" alt="Pantalla de Dividir la cuenta, con total, propina y personas.">
-</p>
-
-### Vision Automation Agent
-Experimento de aprendizaje: Playwright abre el navegador, GPT-4o interpreta capturas de pantalla y el agente decide el siguiente paso. El avance queda en SQLite.
-
-`Node.js` `Playwright` `SQLite`
-
-[Repositorio](https://github.com/leni021/vision-automation-agent)
-
-### mi-sitio.web
-Trabajo de maquetado de 2025, hecho con HTML y CSS: la página de una agencia creativa ficticia, en grupo.
-
-`HTML` `CSS`
-
-[Sitio](https://leni021.github.io/mi-sitio.web/) · [Repositorio](https://github.com/leni021/mi-sitio.web)
-
-<p align="center"><img src="assets/rule.svg" width="960" alt=""></p>
+<p align="center"><img src="assets/senal.svg" width="960" alt=""></p>
 
 ## Tecnologías
 
-**Desarrollo.** JavaScript, Node.js, Express, EJS, Electron, SQLite, HTML y CSS. En los repos también aparecen Playwright, Three.js, Supabase, Multer y Helmet.
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/tecnologias-movil.svg">
+    <img src="assets/tecnologias.svg" width="960" alt="JavaScript, Node.js, Express, Electron, SQLite, HTML, CSS, Three.js, Supabase, n8n, Docker, Git, Linux, Kali Linux, Claude, GitHub">
+  </picture>
+</p>
 
-**Automatización.** n8n, Docker, Google Sheets y Gmail para pedidos, turnos y avisos.
+- **Desarrollo:** JavaScript, Node.js, Express, EJS, Electron, SQLite, HTML, CSS, Three.js, Supabase y Playwright.
+- **Automatización:** n8n, Docker, Google Sheets y Gmail.
+- **Sistemas y redes:** Linux, Kali Linux, Nmap, Wazuh, TCP/IP y reparación de PC.
+- **Cómo construyo:** defino el problema, pruebo lo que sale y lo publico, con desarrollo asistido por IA (Claude Code).
 
-**Sistemas y redes.** Linux, Kali Linux, Nmap, Wazuh, redes TCP/IP y reparación de PC.
-
-**Cómo construyo.** Defino el problema, pruebo lo que sale y lo publico. Uso desarrollo asistido por IA, entre otras herramientas con Claude Code.
-
-<p align="center"><img src="assets/rule.svg" width="960" alt=""></p>
+<p align="center"><img src="assets/senal.svg" width="960" alt=""></p>
 
 ## En curso
 
-Laboratorios que estoy por armar. Todavía están **en construcción**:
+Laboratorios que estoy por armar. Los subo cuando tengan algo para mostrar.
 
-- Mesa de ayuda con GLPI
-- Active Directory con Windows Server
-- Monitoreo con Wazuh
+- [ ] Monitoreo con Wazuh
+- [ ] Active Directory con Windows Server
+- [ ] Mesa de ayuda con GLPI
 
-En [hidalgosoluciones.dev](https://hidalgosoluciones.dev) también figura Flotita, una app en desarrollo para dueños que alquilan autos y motos.
-
-<p align="center"><img src="assets/rule.svg" width="960" alt=""></p>
-
-## Para reclutadores
-
-Busco mi primer trabajo formal en **soporte técnico**, **mesa de ayuda**, **NOC/SOC jr** o **desarrollo jr**, en CABA, híbrido o remoto.
-
-- Disponibilidad inmediata
-- Cualquier turno
-- Inglés técnico de lectura
-
-<p align="center"><img src="assets/rule.svg" width="960" alt=""></p>
+<p align="center"><img src="assets/senal.svg" width="960" alt=""></p>
 
 ## Contacto
 
-- Mail: [favian0218@gmail.com](mailto:favian0218@gmail.com)
-- Sitio: [hidalgosoluciones.dev](https://hidalgosoluciones.dev)
-- LinkedIn: [lenning-hidalgo-ramos](https://www.linkedin.com/in/lenning-hidalgo-ramos-916665216)
+Busco mi primer trabajo formal en **soporte técnico**, **mesa de ayuda**, **NOC/SOC jr** o **desarrollo jr**, en CABA, híbrido o remoto. Disponibilidad inmediata, cualquier turno, inglés técnico de lectura.
+
+<p>
+  <a href="mailto:favian0218@gmail.com"><img src="assets/boton-mail-es.svg" width="114" height="40" alt="Escribime por mail"></a> <a href="https://www.linkedin.com/in/lenning-hidalgo-ramos-916665216"><img src="assets/boton-linkedin.svg" width="107" height="40" alt="LinkedIn"></a> <a href="https://hidalgosoluciones.dev"><img src="assets/boton-sitio-es.svg" width="94" height="40" alt="Mi web"></a>
+</p>
+
+favian0218@gmail.com
 
 <p align="center">
-  <img src="assets/footer-es.svg" width="960" alt="leni en Buenos Aires, listo para el primer turno">
+  <img src="assets/cierre-es.svg" width="960" alt="Gracias por pasar">
 </p>
