@@ -21,6 +21,14 @@ I build web apps, desktop apps and automations. I trained in **Cybersecurity and
 
 ## Projects
 
+<a href="https://github.com/leni021/laboratorio-active-directory"><img src="assets/soporte-en.svg" width="960" alt="Active Directory: a support lab with GLPI"></a>
+
+A fictional company's network in virtual machines: a domain with users, per-area permissions and policies, plus a GLPI help desk that takes its users from the domain. Scripts build it and check the result.
+
+`Windows Server 2025` `Active Directory` `GLPI` `PowerShell` `Debian` `VirtualBox`
+
+<p><a href="https://github.com/leni021/laboratorio-active-directory"><img src="assets/boton-see-code.svg" width="138" height="40" alt="See the code"></a></p>
+
 <a href="https://github.com/leni021/BarberOS"><img src="assets/barberos-en.svg" width="960" alt="BarberOS: bookings, clients and cash"></a>
 
 A Windows desktop app that runs a barbershop: appointment book, clients, barbers, services, products and cash close. It works offline, updates itself and has **15 published versions**.
@@ -72,18 +80,16 @@ A 3D New Year page: you set up your terrace, friends leave rockets with a messag
 
 - **Development:** JavaScript, Node.js, Express, EJS, Electron, SQLite, HTML, CSS, Three.js, Supabase and Playwright.
 - **Automation:** n8n, Docker, Google Sheets and Gmail.
-- **Systems and networks:** Linux, Kali Linux, Nmap, Wazuh, TCP/IP and PC repair.
+- **Systems and networks:** Active Directory, Windows Server, GLPI, PowerShell, VirtualBox, Linux, Kali Linux, Nmap, Wazuh, TCP/IP and PC repair.
 - **How I build:** I define the problem, test the result and ship it, with AI-assisted development (Claude Code).
 
 <p align="center"><img src="assets/senal.svg" width="960" alt=""></p>
 
 ## In progress
 
-Labs I am about to set up. I will publish them once there is something to show.
-
+- [x] Active Directory on Windows Server and a GLPI help desk ([see the lab](https://github.com/leni021/laboratorio-active-directory))
+- [ ] Six support cases solved and documented in that lab
 - [ ] Monitoring with Wazuh
-- [ ] Active Directory on Windows Server
-- [ ] Help desk with GLPI
 
 <p align="center"><img src="assets/senal.svg" width="960" alt=""></p>
 

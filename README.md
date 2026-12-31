@@ -21,6 +21,14 @@ Desarrollo apps web y de escritorio, y automatizaciones. Me oriento a **Blue Tea
 
 ## Proyectos
 
+<a href="https://github.com/leni021/laboratorio-active-directory"><img src="assets/soporte-es.svg" width="960" alt="Active Directory: laboratorio de soporte con GLPI"></a>
+
+La red de una empresa ficticia en máquinas virtuales: dominio con usuarios, permisos por área y políticas, más una mesa de ayuda GLPI que toma los usuarios del dominio. Se arma con scripts y tiene su comprobación.
+
+`Windows Server 2025` `Active Directory` `GLPI` `PowerShell` `Debian` `VirtualBox`
+
+<p><a href="https://github.com/leni021/laboratorio-active-directory"><img src="assets/boton-ver-codigo.svg" width="122" height="40" alt="Ver código"></a></p>
+
 <a href="https://github.com/leni021/BarberOS"><img src="assets/barberos-es.svg" width="960" alt="BarberOS: turnos, clientes y caja"></a>
 
 App de escritorio para Windows que gestiona una barbería: agenda, clientes, barberos, servicios, productos y cierre de caja. Funciona sin internet, se actualiza sola y tiene **15 versiones publicadas**.
@@ -72,18 +80,16 @@ Página de Año Nuevo en 3D: armás tu terraza, tus amigos te dejan cohetes con 
 
 - **Desarrollo:** JavaScript, Node.js, Express, EJS, Electron, SQLite, HTML, CSS, Three.js, Supabase y Playwright.
 - **Automatización:** n8n, Docker, Google Sheets y Gmail.
-- **Sistemas y redes:** Linux, Kali Linux, Nmap, Wazuh, TCP/IP y reparación de PC.
+- **Sistemas y redes:** Active Directory, Windows Server, GLPI, PowerShell, VirtualBox, Linux, Kali Linux, Nmap, Wazuh, TCP/IP y reparación de PC.
 - **Cómo construyo:** defino el problema, pruebo lo que sale y lo publico, con desarrollo asistido por IA (Claude Code).
 
 <p align="center"><img src="assets/senal.svg" width="960" alt=""></p>
 
 ## En curso
 
-Laboratorios que estoy por armar. Los subo cuando tengan algo para mostrar.
-
+- [x] Active Directory con Windows Server y mesa de ayuda con GLPI ([ver el laboratorio](https://github.com/leni021/laboratorio-active-directory))
+- [ ] Seis casos de soporte resueltos y documentados en ese laboratorio
 - [ ] Monitoreo con Wazuh
-- [ ] Active Directory con Windows Server
-- [ ] Mesa de ayuda con GLPI
 
 <p align="center"><img src="assets/senal.svg" width="960" alt=""></p>
 
