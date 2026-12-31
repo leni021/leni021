@@ -5,15 +5,13 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/portada-en-movil.svg">
-    <img src="assets/portada-en.svg" width="960" alt="The city sleeps, I don’t. A night city in motion under the rain: lightning strikes, the power goes out and a blue signal brings it back.">
+    <img src="assets/portada-en.svg" width="960" alt="Welcome. A night city in motion under the rain: lightning strikes, the power goes out and a blue signal brings it back.">
   </picture>
 </p>
 
 # Lenning Hidalgo Ramos
 
 I build web apps, desktop apps and automations. I trained in **Cybersecurity and Networks** (UTN and Fundación Empujar, 2026) and my focus is **Blue Team**: defense, monitoring with Wazuh, and networks.
-
-I work as a motorcycle courier while I write software and build tools for neighborhood businesses.
 
 <p>
   <a href="#projects"><img src="assets/boton-go-projects.svg" width="101" height="40" alt="Projects"></a> <a href="#technologies"><img src="assets/boton-go-technologies.svg" width="142" height="40" alt="Technologies"></a> <a href="#in-progress"><img src="assets/boton-go-in-progress.svg" width="128" height="40" alt="In progress"></a> <a href="#contact"><img src="assets/boton-go-contact.svg" width="99" height="40" alt="Contact"></a>

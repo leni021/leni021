@@ -5,14 +5,13 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/portada-es-movil.svg">
-    <img src="assets/portada-es.svg" width="960" alt="La ciudad duerme, yo no. Una ciudad de noche en movimiento bajo la lluvia: cae un rayo, se corta la luz y una señal celeste la vuelve a prender.">
+    <img src="assets/portada-es.svg" width="960" alt="Bienvenido. Una ciudad de noche en movimiento bajo la lluvia: cae un rayo, se corta la luz y una señal celeste la vuelve a prender.">
   </picture>
 </p>
 
 # Lenning Hidalgo Ramos
 
 Desarrollo apps web y de escritorio, y automatizaciones. Me formé en **Ciberseguridad y Redes** (UTN y Fundación Empujar, 2026) y me oriento a **Blue Team**: defensa, monitoreo con Wazuh y redes.
-
 
 <p>
   <a href="#proyectos"><img src="assets/boton-ir-proyectos.svg" width="116" height="40" alt="Proyectos"></a> <a href="#tecnologías"><img src="assets/boton-ir-tecnologias.svg" width="132" height="40" alt="Tecnologías"></a> <a href="#en-curso"><img src="assets/boton-ir-en-curso.svg" width="104" height="40" alt="En curso"></a> <a href="#contacto"><img src="assets/boton-ir-contacto.svg" width="109" height="40" alt="Contacto"></a>
