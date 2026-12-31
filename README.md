@@ -13,7 +13,6 @@
 
 Desarrollo apps web y de escritorio, y automatizaciones. Me formé en **Ciberseguridad y Redes** (UTN y Fundación Empujar, 2026) y me oriento a **Blue Team**: defensa, monitoreo con Wazuh y redes.
 
-Trabajo de repartidor en moto mientras programo y armo soluciones para negocios de barrio.
 
 <p>
   <a href="#proyectos"><img src="assets/boton-ir-proyectos.svg" width="116" height="40" alt="Proyectos"></a> <a href="#tecnologías"><img src="assets/boton-ir-tecnologias.svg" width="132" height="40" alt="Tecnologías"></a> <a href="#en-curso"><img src="assets/boton-ir-en-curso.svg" width="104" height="40" alt="En curso"></a> <a href="#contacto"><img src="assets/boton-ir-contacto.svg" width="109" height="40" alt="Contacto"></a>
